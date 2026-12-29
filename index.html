@@ -6,7 +6,10 @@
 <meta name="theme-color" content="#0b6e5a">
 <meta name="application-name" content="Fiskora">
 <meta name="apple-mobile-web-app-title" content="Fiskora">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22%230b6e5a%22/%3E%3Cpath%20d%3D%22M12%209h13v4.5h-8v3h6.5V21H17v6h-5z%22%20fill%3D%22%23ffffff%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>:root{color-scheme:light}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Fiskora</title>
 <meta name="claude:search" content="Fiskora, kalkulator pajak penghasilan badan Indonesia untuk menghitung PPh Badan terutang dari laba komersial, koreksi fiskal, dan kompensasi kerugian. Koreksi fiskal dihitung otomatis per jenis biaya atau penghasilan, termasuk penyusutan fiskal aset. Ada hitung mundur dan pengingat kalender batas lapor SPT Tahunan. Mendukung tarif umum 22%, fasilitas Pasal 31E, dan tarif 19% perseroan terbuka, lengkap dengan kredit pajak dan PPh Pasal 29. Satu kolom di ponsel, dua kolom di layar lebar. Juga dikenal sebagai kalkulator pajak perusahaan atau rekonsiliasi fiskal.">
@@ -873,5 +876,6 @@ renderReminder();
 update();
 </script>
 
+<script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 </body>
 </html>
